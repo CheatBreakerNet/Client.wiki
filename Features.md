@@ -1,0 +1,10 @@
+- 1.7.10 (original CheatBreaker) and 1.8.9 (Lunar Client reskin) versions.
+- [CB-like Launcher](https://github.com/Offline-Cheatbreaker/Beta-Launcher/releases).
+- [Website](https://offlinecheatbreaker.com).
+- Windows, MacOS and Linux support.
+- Free cosmetics ([More details](https://github.com/Offline-CheatBreaker/Client/wiki/Cosmetics)).
+- A working friends list.
+- Constant updates - ([Changelogs](https://github.com/Offline-CheatBreaker/Client/releases)).
+- Discord RPC.
+- Original 2018 CB assets (Panorama, icons, etc).
+- Support for the [CheatBreaker Bukkit API](https://github.com/Offline-Cheatbreaker/Offline-CheatBreaker-API).
