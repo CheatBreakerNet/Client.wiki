@@ -7,6 +7,8 @@
 
 [Twitter](https://twitter.com/OfflineCB)
 
-[Discord](https://offlinecheatbreaker.com/Discord)
+[Discord](https://discord.offlinecheatbreaker.com)
+
+[Telegram](https://t.me/OfflineCheatBreaker)
 
 [GitHub](https://github.com/Offline-CheatBreaker)
