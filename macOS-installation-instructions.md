@@ -2,10 +2,10 @@
 
 - Click on the download button.
 
-- Click on `MacOS`.
+- Click on `macOS`.
 
 - Click on `DOWNLOAD`.
 
-- Right click the installer and press `Open`. When [this message](https://git.io/JITv5) will pop up, press `Open` and follow the steps.
+- Right click the installer and press `Open`. When [this message](https://git.io/JITv5) appears, press `Open` and follow the steps to install our launcher.
 
-- To play just select the version of Offline CheatBreaker that you want to use.
+- To play, just select the version of Offline CheatBreaker that you want to use.
