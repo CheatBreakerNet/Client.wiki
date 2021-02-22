@@ -10,4 +10,4 @@
 
 - Press `Install`.
 
-- To play just select the version of Offline CheatBreaker that you want to use.
+- To play, just select the version of Offline CheatBreaker that you want to use.
