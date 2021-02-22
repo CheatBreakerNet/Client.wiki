@@ -1,7 +1,7 @@
 - 1.7.10 (original CheatBreaker) and 1.8.9 (Lunar Client reskin) versions.
 - [CB-like Launcher](https://github.com/Offline-Cheatbreaker/Launcher/releases).
 - 2018 and 2017 CB main menus (1.7.10).
-- Windows, MacOS and Linux support.
+- Windows, macOS and Linux support.
 - Free cosmetics ([More details](https://github.com/Offline-CheatBreaker/Client/wiki/Cosmetics)).
 - Original 2018 CB assets (Panorama, icons, etc).
 - [Website](https://offlinecheatbreaker.com).
