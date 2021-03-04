@@ -10,4 +10,6 @@
 
 - Press `Install`.
 
+- Debian users might also need to run two commands to fix permissions (`sudo chown root:root /usr/bin/.offlinecheatbreaker/chrome-sandbox` and `sudo chmod 4755 /usr/bin/.offlinecheatbreaker/chrome-sandbox`)
+
 - To play, just select the version of Offline CheatBreaker that you want to use.
