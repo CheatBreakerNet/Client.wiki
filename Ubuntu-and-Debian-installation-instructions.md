@@ -6,7 +6,7 @@
 
 - Click on `DOWNLOAD`.
 
-- Open the deb file in your Software Manager (in most cases you can just double click it).
+- Open the deb file in your Software Manager (in most cases you can just double click it) (or install it using the `sudo dpkg -i Offline_CheatBreaker_Beta.deb` command).
 
 - Press `Install`.
 
