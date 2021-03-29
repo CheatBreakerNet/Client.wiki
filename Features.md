@@ -2,8 +2,8 @@
 - [CB-like Launcher](https://github.com/Offline-Cheatbreaker/Launcher/releases).
 - 2018 and 2017 CB main menus (1.7.10).
 - Windows, macOS and Linux support.
-- Free cosmetics ([More details](https://github.com/Offline-CheatBreaker/Client/wiki/Cosmetics)).
-- Original 2018 CB assets (Panorama, icons, etc).
+- Free custom-made cosmetics ([More details](https://github.com/Offline-CheatBreaker/Client/wiki/Cosmetics)).
+- Original 2018 CB assets (Panorama, icons, cosmetics, etc).
 - [Website](https://offlinecheatbreaker.com).
 - A working friends list.
 - Constant updates - ([Changelogs](https://github.com/Offline-CheatBreaker/Client/releases)).
