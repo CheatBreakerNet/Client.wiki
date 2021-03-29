@@ -2,7 +2,7 @@
 
 Everyone get all our normal cosmetics automatically.
 
-To get special cosmetics, media cosmetics or Nitro cosmetics, you'll need to join the [Discord server](https://discord.offlinecheatbreaker.com) and follow the instructions in `#special-cosmetics`, `#media-role` and `#nitro-cosmetics` channels.
+To get Special cosmetics, Media cosmetics or Nitro cosmetics, you'll need to join the [Discord server](https://discord.offlinecheatbreaker.com) and follow the instructions in `#special-cosmetics`, `#media-role` and `#nitro-cosmetics` channels.
 
 **Submit cosmetics**
 
