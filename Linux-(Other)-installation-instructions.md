@@ -1,4 +1,4 @@
-- You'll need to download and install the latest version of Java JDK 8 64-Bit (This process is different on every Linux distro so you'll need to Google it).
+- You'll need to download and install `Java JRE 8 111` 64-bit (This process is different on every Linux distro so you'll need to Google it).
 
 - Go to our website: https://OfflineCheatBreaker.com.
 
