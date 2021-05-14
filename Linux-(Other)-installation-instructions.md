@@ -1,4 +1,4 @@
-- You'll need to download and install `Java JRE 8 111` 64-bit (This process is different on every Linux distro so you'll need to Google it).
+- You'll need to download and install [`Java JRE 8 111`](https://www.oracle.com/java/technologies/javase/javase8-archive-downloads.html) 64-bit (This process is different on every Linux distro so you'll need to Google it).
 
 - Go to our website: https://OfflineCheatBreaker.com.
 
