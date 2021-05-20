@@ -1,7 +1,4 @@
-# Full cosmetics list
-
-## Normal cosmetics - (Available for everyone from the ingame cosmetics menu)
-
+## Normal - (Available for everyone from the ingame cosmetics menu)
 ### Capes:
 - [CB Solid White](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/CB%20Solid%20White.png)
 - [CB Solid Red](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/CB%20Solid%20Red.png)
@@ -70,8 +67,6 @@
 - [CB Black Purple City](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/CB%20Black%20Purple%20City.png)
 - [CB Red Purple City](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/CB%20Red%20Purple%20City.png)
 - [CB Orange Purple City](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/CB%20Orange%20Purple%20City.png)
-
-
 ### Wings:
 - [Black](https://offlinecheatbreaker.com/Cosmetics/Normal/Wings/Black.png)
 - [Blue](https://offlinecheatbreaker.com/Cosmetics/Normal/Wings/Blue.png)
@@ -165,3 +160,41 @@
 - [Purple Galaxy](https://offlinecheatbreaker.com/Cosmetics/Normal/Wings/Purple%20Galaxy.png)
 - [Dark Red Galaxy](https://offlinecheatbreaker.com/Cosmetics/Normal/Wings/Dark%20Red%20Galaxy.png)
 - [Yellow Galaxy](https://offlinecheatbreaker.com/Cosmetics/Normal/Wings/Yellow%20Galaxy.png)
+
+
+## Special - (Achievable by winning giveaways in our [Discord server](https://discord.offlinecheatbreaker.com) or by Nitro boosting)
+### Capes:
+- [MineHQ Network White](https://offlinecheatbreaker.com/Cosmetics/Server/Capes/MineHQ%20White.png)
+- [MineHQ Network Black](https://offlinecheatbreaker.com/Cosmetics/Server/Capes/MineHQ%20Black.png)
+- [CB Gold](https://offlinecheatbreaker.com/Cosmetics/Special/Capes/CB%20Gold.png)
+- [Ziblacking](https://offlinecheatbreaker.com/Cosmetics/Media/Capes/Ziblacking.png)
+### Wings:
+- [Gold](https://offlinecheatbreaker.com/Cosmetics/Special/Wings/Gold.png)
+
+
+## Nitro - (Achievable by Nitro boosting our [Discord server](https://discord.offlinecheatbreaker.com))
+### Capes:
+- [Nitro Booster](https://offlinecheatbreaker.com/Cosmetics/Nitro/Capes/Nitro%20Booster.png)
+- [CB Nitro](https://offlinecheatbreaker.com/Cosmetics/Nitro/Capes/CB%20Nitro.png)
+
+
+## Media - (Achievable by becoming a media team member. More info in our [Discord server](https://discord.offlinecheatbreaker.com))
+### Capes:
+- [YouTube](https://offlinecheatbreaker.com/Cosmetics/Media/Capes/YouTube.png)
+- [YouTube Famous](https://offlinecheatbreaker.com/Cosmetics/Media/Capes/YouTube%20Famous.png)
+- [Twitch](https://offlinecheatbreaker.com/Cosmetics/Media/Capes/Twitch.png)
+- [Twitch Famous](https://offlinecheatbreaker.com/Cosmetics/Media/Capes/Twitch%20Famous.png)
+
+
+## Exclusive - (Not achievable anymore or Staff only)
+### Capes:
+- [GoldenPvP Forest](https://offlinecheatbreaker.com/Cosmetics/Server/Capes/GoldenPvP%20Forest.png)
+- [GoldenPvP Sea](https://offlinecheatbreaker.com/Cosmetics/Server/Capes/GoldenPvP%20Sea.png)
+
+
+
+## Submit cosmetics
+
+In order to submit cosmetics, you'll need to join our [Discord server](https://discord.offlinecheatbreaker.com) and post the png file in the `#cosmetics-designs` channel.
+
+**Please note** that the cosmetics you post must be made by **you**!
