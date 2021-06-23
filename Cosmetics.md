@@ -204,7 +204,65 @@
 - [Ultra Network White](https://offlinecheatbreaker.com/Cosmetics/Server/Capes/Ultra%20White.png)
 ### Wings:
 - [Gold](https://offlinecheatbreaker.com/Cosmetics/Special/Wings/Gold.png)
-
+### Emotes:
+- Wave
+- Hands up
+- Floss
+- Dab
+- T-Pose
+- Shrug
+- Facepalm
+- Fresh
+- Hype
+- Squat Kick
+- L Dance
+- Tidy
+- Free Flow
+- Shimmer
+- Get Funky
+- Gun Lean
+- Gangnam Style
+- Salute
+- Bitchslap
+- Bongo Cat
+- Breathtaking
+- Disgusted
+- Exhausted
+- Punch
+- Sneeze
+- Threatening
+- Woah
+- Boneless
+- Best Mates
+- [Default](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Default.mp4)
+- Disco Fever
+- Electro Shuffle
+- Floss
+- Infinite Dab
+- Orange Justice
+- Skibidi
+- Boy
+- Bow
+- Calculated
+- Chicken
+- Clapping
+- Club
+- Confused
+- Crying
+- Dab
+- Facepalm
+- Fist
+- Laughing
+- No
+- Pointing
+- Popcorn
+- Pure Salt
+- Shrug
+- T Pose
+- Thinking
+- Twerk
+- Wave
+- Yes
 
 ## Nitro - (Achievable by Nitro boosting our [Discord server](https://discord.offlinecheatbreaker.com))
 ### Capes:
