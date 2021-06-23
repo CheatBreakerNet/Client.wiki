@@ -205,64 +205,64 @@
 ### Wings:
 - [Gold](https://offlinecheatbreaker.com/Cosmetics/Special/Wings/Gold.png)
 ### Emotes:
-- Wave
-- Hands up
-- Floss
-- Dab
-- T-Pose
-- Shrug
-- Facepalm
-- Fresh
-- Hype
-- Squat Kick
-- L Dance
-- Tidy
-- Free Flow
-- Shimmer
-- Get Funky
-- Gun Lean
-- Gangnam Style
-- Salute
-- Bitchslap
-- Bongo Cat
-- Breathtaking
-- Disgusted
-- Exhausted
-- Punch
-- Sneeze
-- Threatening
-- Woah
-- Boneless
-- Best Mates
+- [Legacy Wave](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Legacy%20Wave.mp4)
+- [Hands up](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Hands%20up.mp4)
+- [Legacy Floss](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Legacy%20Floss.mp4)
+- [Legacy Dab](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Legacy%20Dab.mp4)
+- [T-Pose](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/T-Pose.mp4)
+- [Legacy Shrug](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Legacy%20Shrug.mp4)
+- [Legacy Facepalm](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Legacy%20Facepalm.mp4)
+- [Fresh](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Fresh.mp4)
+- [Hype](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Hype.mp4)
+- [Squat Kick](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Squat%20Kick.mp4)
+- [L Dance](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/L%20Dance.mp4)
+- [Tidy](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Tidy.mp4)
+- [Free Flow](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Free%20Flow.mp4)
+- [Shimmer](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Shimmer.mp4)
+- [Get Funky](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Get%20Funky.mp4)
+- [Gun Lean](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Gun%20Lean.mp4)
+- [Gangnam Style](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Gangnam%20Style.mp4)
+- [Salute](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Salute.mp4)
+- [Bitchslap](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Bitchslap.mp4)
+- [Bongo Cat](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Bongo%20Cat.mp4)
+- [Breathtaking](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Breathtaking.mp4)
+- [Disgusted](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Disgusted.mp4)
+- [Exhausted](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Exhausted.mp4)
+- [Punch](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Punch.mp4)
+- [Sneeze](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Sneeze.mp4)
+- [Threatening](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Threatening.mp4)
+- [Woah](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Woah.mp4)
+- [Boneless](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Boneless.mp4)
+- [Best Mates](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Best%20Mates.mp4)
 - [Default](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Default.mp4)
-- Disco Fever
-- Electro Shuffle
-- Floss
-- Infinite Dab
-- Orange Justice
-- Skibidi
-- Boy
-- Bow
-- Calculated
-- Chicken
-- Clapping
-- Club
-- Confused
-- Crying
-- Dab
-- Facepalm
-- Fist
-- Laughing
-- No
-- Pointing
+- [Disco Fever](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Disco%20Fever.mp4)
+- [Electro Shuffle](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Electro%20Shuffle.mp4)
+- [Floss](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Floss.mp4)
+- [Infinite Dab](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Infinite%20Dab.mp4)
+- [Orange Justice](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Orange%20Justice.mp4)
+- [Skibidi](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Skibidi.mp4)
+- [Boy](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Boy.mp4)
+- [Bow](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Bow.mp4)
+- [Calculated](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Calculated.mp4)
+- [Chicken](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Chicken.mp4)
+- [Clapping](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Clapping.mp4)
+- [Club](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Club.mp4)
+- [Confused](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Confused.mp4)
+- [Crying](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Crying.mp4)
+- [Dab](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Dab.mp4)
+- [Facepalm](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Facepalm.mp4)
+- [Fist](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Fist.mp4)
+- [Laughing](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Laughing.mp4)
+- [No](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/No.mp4)
+- [Pointing](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Pointing.mp4)
 - Popcorn
 - Pure Salt
-- Shrug
-- T Pose
-- Thinking
-- Twerk
-- Wave
-- Yes
+- [Shrug](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Shrug.mp4)
+- [T Pose](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/T%20Pose)
+- [Thinking](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Thinking.mp4)
+- [Twerk](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Twerk.mp4)
+- [Wave](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Wave.mp4)
+- [Yes](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Yes.mp4)
 
 ## Nitro - (Achievable by Nitro boosting our [Discord server](https://discord.offlinecheatbreaker.com))
 ### Capes:
