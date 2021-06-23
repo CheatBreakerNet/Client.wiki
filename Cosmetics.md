@@ -209,7 +209,7 @@
 - [Hands up](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Hands%20up.mp4)
 - [Legacy Floss](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Legacy%20Floss.mp4)
 - [Legacy Dab](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Legacy%20Dab.mp4)
-- [T-Pose](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/T-Pose.mp4)
+- [Legacy T-Pose](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Legacy%20T%20Pose.mp4)
 - [Legacy Shrug](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Legacy%20Shrug.mp4)
 - [Legacy Facepalm](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Legacy%20Facepalm.mp4)
 - [Fresh](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Fresh.mp4)
