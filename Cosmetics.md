@@ -258,7 +258,7 @@
 - Popcorn
 - Pure Salt
 - [Shrug](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Shrug.mp4)
-- [T Pose](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/T%20Pose)
+- [T Pose](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/T%20Pose.mp4)
 - [Thinking](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Thinking.mp4)
 - [Twerk](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Twerk.mp4)
 - [Wave](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Wave.mp4)
