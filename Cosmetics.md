@@ -4,8 +4,6 @@
 - [CB Solid Red](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/CB%20Solid%20Red.png)
 - [OG Black CB](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/OG%20CB%20Black.png)
 - [OG White CB](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/OG%20CB%20White.png)
-- [Ultra Network (Black background)](https://offlinecheatbreaker.com/Cosmetics/Server/Capes/Ultra%20Black.png)
-- [Ultra Network (White background)](https://offlinecheatbreaker.com/Cosmetics/Server/Capes/Ultra%20White.png)
 - [CB Landscape](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/CB%20Landscape.png)
 - [CB Winter](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/CB%20Winter.png)
 - [Candy Stick](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/Candy%20Stick.png)
@@ -202,6 +200,8 @@
 - [MineHQ Network Black](https://offlinecheatbreaker.com/Cosmetics/Server/Capes/MineHQ%20Black.png)
 - [CB Gold](https://offlinecheatbreaker.com/Cosmetics/Special/Capes/CB%20Gold.png)
 - [Ziblacking](https://offlinecheatbreaker.com/Cosmetics/Media/Capes/Ziblacking.png)
+- [Ultra Network Black](https://offlinecheatbreaker.com/Cosmetics/Server/Capes/Ultra%20Black.png)
+- [Ultra Network White](https://offlinecheatbreaker.com/Cosmetics/Server/Capes/Ultra%20White.png)
 ### Wings:
 - [Gold](https://offlinecheatbreaker.com/Cosmetics/Special/Wings/Gold.png)
 
