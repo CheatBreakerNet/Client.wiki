@@ -293,3 +293,5 @@
 In order to submit cosmetics, you'll need to join our [Discord server](https://discord.offlinecheatbreaker.com) and post the png file in the `#cosmetics-designs` channel.
 
 **Please note** that the cosmetics you post must be made by **you**!
+
+If your submission was added to the client, you'll get the `cosmetics-designer` role.
