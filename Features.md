@@ -1,11 +1,12 @@
-- 1.7.10 (original CheatBreaker) and 1.8.9 (Lunar Client reskin) versions.
-- [CB-like Launcher](https://github.com/Offline-Cheatbreaker/Launcher/releases).
-- 2018 and 2017 CB main menus (1.7.10).
-- Windows, macOS and Linux support.
-- Free custom-made cosmetics ([More details](https://github.com/Offline-CheatBreaker/Client/wiki/Cosmetics)).
-- Original 2018 CB assets (Panorama, icons, cosmetics, etc).
-- [Website](https://offlinecheatbreaker.com).
-- A working friends list.
-- Constant updates - ([Changelogs](https://github.com/Offline-CheatBreaker/Client/releases)).
-- Discord RPC.
-- Support for the [CheatBreaker Bukkit API](https://github.com/Offline-Cheatbreaker/Offline-CheatBreaker-API).
+- 1.7.10 (original CheatBreaker) and 1.8.9 (Lunar Client reskin) versions (both versions include our own modifications as well)
+- CB-like Launcher ([More details](https://github.com/Offline-Cheatbreaker/Launcher/releases))
+- 2018 and 2017 CB main menus (on 1.7.10)
+- Windows, macOS and Linux support
+- Free custom-made cosmetics ([More details](https://github.com/Offline-CheatBreaker/Client/wiki/Cosmetics))
+- Free Emotes & Other custom-made special cosmetics ([More details](https://github.com/Offline-Cheatbreaker/Client/wiki/Cosmetics#special---achievable-by-winning-giveaways-in-our-discord-server-or-by-nitro-boosting))
+- Original 2018 CB assets (Panorama, icons, cosmetics, etc)
+- [Website](https://offlinecheatbreaker.com)
+- A working in-game friends list (with chat)
+- Constant updates - ([Changelogs](https://github.com/Offline-CheatBreaker/Client/releases))
+- Discord RPC
+- Support for the [CheatBreaker Bukkit API](https://github.com/Offline-Cheatbreaker/Offline-CheatBreaker-API)
