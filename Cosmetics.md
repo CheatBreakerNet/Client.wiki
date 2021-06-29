@@ -192,6 +192,7 @@
 - [Bone Dark Red](https://offlinecheatbreaker.com/Cosmetics/Nitro/Wings/Bone%20Dark%20Red.png)
 - [Dark Blood](https://offlinecheatbreaker.com/Cosmetics/Nitro/Wings/Dark%20Blood.png)
 - [Void](https://offlinecheatbreaker.com/Cosmetics/Nitro/Wings/Void.png)
+- [Cheese](https://offlinecheatbreaker.com/Cosmetics/Normal/Wings/Cheese.png)
 
 
 ## Special - (Achievable by winning giveaways in our [Discord server](https://discord.offlinecheatbreaker.com) or by Nitro boosting)
