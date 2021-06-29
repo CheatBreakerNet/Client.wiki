@@ -189,9 +189,9 @@
 - [Light Red Stripes](https://offlinecheatbreaker.com/Cosmetics/Normal/Wings/Light%20Red%20Stripes.png)
 - [Light Yellow Stripes](https://offlinecheatbreaker.com/Cosmetics/Normal/Wings/Light%20Yellow%20Stripes.png)
 - [Pink Stripes](https://offlinecheatbreaker.com/Cosmetics/Normal/Wings/Pink%20Stripes.png)
-- [Bone Dark Red](https://offlinecheatbreaker.com/Cosmetics/Nitro/Wings/Bone%20Dark%20Red.png)
-- [Dark Blood](https://offlinecheatbreaker.com/Cosmetics/Nitro/Wings/Dark%20Blood.png)
-- [Void](https://offlinecheatbreaker.com/Cosmetics/Nitro/Wings/Void.png)
+- [Bone Dark Red](https://offlinecheatbreaker.com/Cosmetics/Normal/Wings/Bone%20Dark%20Red.png)
+- [Dark Blood](https://offlinecheatbreaker.com/Cosmetics/Normal/Wings/Dark%20Blood.png)
+- [Void](https://offlinecheatbreaker.com/Cosmetics/Normal/Wings/Void.png)
 - [Cheese](https://offlinecheatbreaker.com/Cosmetics/Normal/Wings/Cheese.png)
 
 
