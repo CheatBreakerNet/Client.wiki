@@ -51,8 +51,8 @@
 - [CB Supernova](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/CB%20Supernova.png)
 - [CB Tokyo](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/CB%20Tokyo.png)
 - [Polar Bear](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/Polar%20Bear.png)
-- [CB Vampire](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/CB%20Vampire.png)
-- [CB Vampire Outline](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/CB%20Vampire%20Outline.png)
+- [OG CB Vampire](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/OG%20CB%20Vampire.png)
+- [OG CB Vampire Outline](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/OG%20CB%20Vampire%20Outline.png)
 - [CB Sea](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/CB%20Sea.png)
 - [CB Rainbow](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/CB%20Rainbow.png)
 - [OG CB Blue](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/OG%20CB%20Blue.png)
@@ -72,6 +72,12 @@
 - [CB Purple Galaxy](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/CB%20Purple%20Galaxy.png)
 - [CB Night](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/CB%20Night.png)
 - [CB Solid Black](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/CB%20Solid%20Black.png)
+- [CB Vampire](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/CB%20Vampire.png)
+- [Pitch Black CB](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/Pitch%20Black%20CB.png)
+- [Foggy Red CB](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/Foggy%20Red%20CB.png)
+- [Foggy Blue CB](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/Foggy%20Blue%20CB.png)
+- [CB Sky](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/CB%20Sky.png)
+- [Turtle](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/Turtle.png)
 ### Wings:
 - [Black](https://offlinecheatbreaker.com/Cosmetics/Normal/Wings/Black.png)
 - [Blue](https://offlinecheatbreaker.com/Cosmetics/Normal/Wings/Blue.png)
@@ -193,6 +199,8 @@
 - [Dark Blood](https://offlinecheatbreaker.com/Cosmetics/Normal/Wings/Dark%20Blood.png)
 - [Void](https://offlinecheatbreaker.com/Cosmetics/Normal/Wings/Void.png)
 - [Cheese](https://offlinecheatbreaker.com/Cosmetics/Normal/Wings/Cheese.png)
+- [Butterfly Pink Gradient](https://offlinecheatbreaker.com/Cosmetics/Normal/Wings/Butterfly%20Pink%20Gradient.png)
+- [Butterfly Purple Gradient](https://offlinecheatbreaker.com/Cosmetics/Normal/Wings/Butterfly%20Purple%20Gradient.png)
 
 
 ## Special - (Achievable by winning giveaways in our [Discord server](https://discord.offlinecheatbreaker.com) or by Nitro boosting)
