@@ -78,6 +78,10 @@
 - [Foggy Blue CB](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/Foggy%20Blue%20CB.png)
 - [CB Sky](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/CB%20Sky.png)
 - [Turtle](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/Turtle.png)
+- [Shield](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/Shield.png)
+- [Netherite](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/Netherite.png)
+- [Blue Turtle](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/Blue%20Turtle.png)
+- [CB Enderman](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/CB%20Enderman.png)
 ### Wings:
 - [Black](https://offlinecheatbreaker.com/Cosmetics/Normal/Wings/Black.png)
 - [Blue](https://offlinecheatbreaker.com/Cosmetics/Normal/Wings/Blue.png)
@@ -213,6 +217,7 @@
 - [Ultra Network White](https://offlinecheatbreaker.com/Cosmetics/Server/Capes/Ultra%20White.png)
 ### Wings:
 - [Gold](https://offlinecheatbreaker.com/Cosmetics/Special/Wings/Gold.png)
+- [Ziblacking](https://offlinecheatbreaker.com/Cosmetics/Special/Wings/Ziblacking.png)
 ### Emotes:
 - [Legacy Wave](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Legacy%20Wave.mp4)
 - [Hands up](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Hands%20up.mp4)
