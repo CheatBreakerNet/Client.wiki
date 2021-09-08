@@ -85,6 +85,7 @@
 - [CB 8Bit City](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/CB%208Bit%20City.png)
 - [CB 8Bit Mountains](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/CB%208Bit%20Mountains.png)
 - [Futuristic CB](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/Futuristic%20CB.png)
+- [CB Cherry Tree](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/CB%20Cherry%20Tree.png)
 ### Wings:
 - [Black](https://offlinecheatbreaker.com/Cosmetics/Normal/Wings/Black.png)
 - [Blue](https://offlinecheatbreaker.com/Cosmetics/Normal/Wings/Blue.png)
