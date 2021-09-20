@@ -9,4 +9,4 @@
 - A working in-game friends list (with chat)
 - Constant updates - ([Changelogs](https://github.com/Offline-CheatBreaker/Client/releases))
 - Discord RPC
-- Support for the [CheatBreaker Bukkit API](https://github.com/Offline-Cheatbreaker/Offline-CheatBreaker-API)
+- Support for the [CheatBreaker Bukkit API](https://github.com/Offline-Cheatbreaker/Bukkit-API)
