@@ -1,5 +1,7 @@
 - You'll need to download and install [`Java JRE/JDK 8 111`](https://www.oracle.com/java/technologies/javase/javase8-archive-downloads.html) 64-bit (This process is different on every Linux distro so you'll need to Google it).
 
+(Alternatively, you can download the standalone [`JRE 8u111`](https://downloads.offlinecheatbreaker.com/jre/Linux/8u111/jre.zip) used in our launchers and extract it into `/usr/bin/.offlinecheatbreaker/jre`).
+
 - Go to our website: https://OfflineCheatBreaker.com.
 
 - Click on the download button.
