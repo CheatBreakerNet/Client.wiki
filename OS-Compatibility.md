@@ -6,7 +6,7 @@ Feel free to create a new [issue](https://github.com/Offline-Cheatbreaker/Client
 
 | Version | Compatible? |                                                                                    Notes                                                                                   |
 |:-------:|:-----------:|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
-|    11   |     Yes     |                                                                        Tested on a development build                                                                       |
+|    11   |     Yes     |                                                                                                                                               |
 |    10   |     Yes     | If you're using Intel HD Graphics 3000 (or below), [read here](https://github.com/Offline-Cheatbreaker/Launcher/wiki/Temporary-fix-for-Intel-HD-Graphics-3000-(and-below)) |
 |    8    |     Yes     |                                                                                                                                                                            |
 |    7    |     Yes     |                                Depending on your Service Pack, the launcher might not render correctly, resulting in a white screen                               |
