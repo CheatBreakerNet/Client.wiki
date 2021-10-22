@@ -38,3 +38,5 @@
 | FOV Mod                   | ✕      | ✓     |                                                                                                                                                                                    |
 | Screenshot Uploader       | ✓      | ✓     | Can't be turned off on 1.7.10                                                                                                                                                      |
 | Net Graph                 | ✕      | ✓     |                                                                                                                                                                                    |
+| Memory Usage              | ✓      | ✓     |                                                                                                                                                                                    |
+| Saturation                | ✓      | ✓     |                                                                                                                                                                                    |
