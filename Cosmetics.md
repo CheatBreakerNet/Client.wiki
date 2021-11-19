@@ -302,6 +302,12 @@
 - [Twitch Famous](https://offlinecheatbreaker.com/Cosmetics/Media/Capes/Twitch%20Famous.png)
 
 
+## Server - (Cosmetics for our partnered servers. Achievable by joining giveaways)
+### Capes:
+- [Cold Basic](https://offlinecheatbreaker.com/Cosmetics/Server/Capes/Cold%20Basic.png)
+- [Cold Stark](https://offlinecheatbreaker.com/Cosmetics/Server/Capes/Cold%20Stark.png)
+
+
 ## Exclusive - (Not achievable anymore or Staff only)
 ### Capes:
 - [GoldenPvP Forest](https://offlinecheatbreaker.com/Cosmetics/Server/Capes/GoldenPvP%20Forest.png)
