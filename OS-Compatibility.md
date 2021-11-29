@@ -15,6 +15,7 @@ Feel free to create a new [issue](https://github.com/Offline-Cheatbreaker/Client
 
 |        Version        | Compatible? | Notes |
 |:---------------------:|:-----------:|:-----:|
+|     Monterey (12.x)   |     Yes     |       |
 |     Big Sur (11.x)    |     Yes     |       |
 |   Catalina (10.15.x)  |     Yes     |       |
 |    Mojave (10.14.x)   |     Yes     |       |
