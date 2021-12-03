@@ -19,6 +19,8 @@ In addition, feel free to visit our [OS Compatibility](https://github.com/Offlin
 
 ## Login issues
 
+**Before proceeding, make sure that you launched normal Minecraft (from the official Minecraft launcher) on your PC at least once.**
+
 ### Mojang accounts
 
 If you're unable to login, make sure that
