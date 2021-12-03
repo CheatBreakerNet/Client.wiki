@@ -10,7 +10,7 @@ The launcher, 1.7.10 and 1.8.9 save their logs into the same log file which can 
 
 ## Installation issues
 
-Make sure that
+Make sure that:
 
 - You have at least 300MB available on your main system drive
 - Make sure that the installer runs as admin/root - Unless you're using the Linux (Other) version
@@ -19,11 +19,11 @@ In addition, feel free to visit our [OS Compatibility](https://github.com/Offlin
 
 ## Login issues
 
-**Before proceeding, make sure that you launched normal Minecraft (from the official Minecraft launcher) on your PC at least once.**
+**Before proceeding, make sure that you launched normal Minecraft (from the official Minecraft launcher) on your PC at least once**
 
 ### Mojang accounts
 
-If you're unable to login, make sure that
+If you're unable to login, make sure that:
 
 - You're using your **Mojang Email and Password** when logging in
 - You didn't log in too many times in a short time period
@@ -35,7 +35,7 @@ Simply wait a bit and then try again.
 
 ### Microsoft accounts
 
-If you're unable to login, make sure that
+If you're unable to login, make sure that:
 
 - Your account's age is set to at least 18 years old or that you have a parent account linked
 - Online multiplayer is enabled in your [Xbox privacy settings](https://account.xbox.com/en-us/Settings?activetab=main:privilegetab)
@@ -45,7 +45,7 @@ If you're unable to login, make sure that
 
 ## Launch error message
 
-If you're getting a `There was an error trying to launch the client` message, make sure that
+If you're getting a `There was an error trying to launch the client` message, make sure that:
 
 - You have at least 300MB available on your main system drive
 - Your firewall isn't blocking the Offline CheatBreaker launcher
