@@ -64,3 +64,17 @@ Crashes while playing can be caused by a couple of reasons:
 - You need to allocate more RAM in the launcher's settings page
 - The server you're playing on has a faulty configuration
 - Any other reason - Feel free to create a new [Issue](https://github.com/Offline-CheatBreaker/Client/issues) if you're unable to resolve it by yourself
+
+## Lagspikes
+
+If you're experiencing lagspikes, turning on the following settings may help you remove/reduce them:
+
+- `Smooth FPS`
+- `Smooth World`
+- `Dynamic Updates`
+
+Under `Video Settings` -> `Performance`
+
+- `Lazy Chunk Loading`
+
+Under the CheatBreaker `Performance` settings
