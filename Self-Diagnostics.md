@@ -1,0 +1,57 @@
+## Launcher & Client logs
+
+The launcher, 1.7.10 and 1.8.9 save their logs into the same log file which can be found here:
+
+- Windows: `%appdata%\Offline CheatBreaker\logs\renderer.log`
+- macOS: `~/Library/Logs/Offline CheatBreaker/renderer.log`
+- Linux: `~/.config/Offline CheatBreaker/logs/renderer.log`
+
+**(Note: Log saving requires the launcher to stay open or hidden)**
+
+## Login issues
+
+### Mojang accounts
+
+If you're unable to login, make sure that
+
+- You're using your **Mojang Email and Password** when logging in.
+- You didn't log in too many times in a short time period
+- Your firewall isn't blocking the Offline CheatBreaker launcher
+
+If you're unable to login, there's a chance that you're being rate limited by Mojang or that their authentication servers are offline.
+
+Simply wait a bit and then try again.
+
+### Microsoft accounts
+
+If you're unable to login, make sure that
+
+- Your account's age is set to at least 18 years old or that you have a parent account linked
+- Online multiplayer is enabled in your [Xbox privacy settings](https://account.xbox.com/en-us/Settings?activetab=main:privilegetab)
+- Your firewall isn't blocking the Offline CheatBreaker launcher
+
+**(Note: Xbox Game Pass accounts aren't supported at the moment)**
+
+## Launch error message
+
+If you're getting a `There was an error trying to launch the client` message, make sure that
+
+- You have at least 300MB available on your main system drive
+- Your firewall isn't blocking the Offline CheatBreaker launcher
+- You have a stable internet connection - Having an unstable connection may trigger that error message but keep downloading so simply ignore it
+
+## Crashes on launch
+
+Crashes on start up can be caused by a couple of reasons:
+
+- Usage of GPUs older than Intel HD Graphics 4000 (2012) - [Fix](https://github.com/Offline-CheatBreaker/Launcher/wiki/Temporary-fix-for-Intel-HD-Graphics-3000-(and-below))
+- Usage of incompatible shaders - Any shaders that support Minecraft 1.9+ will crash Offline CheatBreaker 1.8.9 due to incompatible textures
+- Any other reason - Feel free to create a new [Issue](https://github.com/Offline-CheatBreaker/Client/issues) if you're unable to resolve it by yourself
+
+## Crashes while playing
+
+Crashes while playing can be caused by a couple of reasons:
+
+- You need to allocate more RAM in the launcher's settings page
+- The server you're playing on has a faulty configuration
+- Any other reason - Feel free to create a new [Issue](https://github.com/Offline-CheatBreaker/Client/issues) if you're unable to resolve it by yourself
