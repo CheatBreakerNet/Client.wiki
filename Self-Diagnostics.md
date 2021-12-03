@@ -8,6 +8,15 @@ The launcher, 1.7.10 and 1.8.9 save their logs into the same log file which can 
 
 **(Note: Log saving requires the launcher to stay open or hidden)**
 
+## Installation issues
+
+Make sure that
+
+- You have at least 300MB available on your main system drive
+- Make sure that the installer runs as admin/root - Unless you're using the Linux (Other) version
+
+In addition, feel free to visit our [OS Compatibility](https://github.com/Offline-Cheatbreaker/Client/wiki/OS-Compatibility) page for specific notes for your operating system
+
 ## Login issues
 
 ### Mojang accounts
@@ -44,7 +53,7 @@ If you're getting a `There was an error trying to launch the client` message, ma
 
 Crashes on start up can be caused by a couple of reasons:
 
-- Usage of GPUs older than Intel HD Graphics 4000 (2012) - [Fix](https://github.com/Offline-CheatBreaker/Launcher/wiki/Temporary-fix-for-Intel-HD-Graphics-3000-(and-below))
+- Usage of GPUs older than Intel HD Graphics 4000 (2012) - [Temporary fix](https://github.com/Offline-CheatBreaker/Launcher/wiki/Temporary-fix-for-Intel-HD-Graphics-3000-(and-below))
 - Usage of incompatible shaders - Any shaders that support Minecraft 1.9+ will crash Offline CheatBreaker 1.8.9 due to incompatible textures
 - Any other reason - Feel free to create a new [Issue](https://github.com/Offline-CheatBreaker/Client/issues) if you're unable to resolve it by yourself
 
