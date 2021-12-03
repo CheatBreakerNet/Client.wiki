@@ -78,3 +78,27 @@ Under `Video Settings` -> `Performance`
 - `Lazy Chunk Loading`
 
 Under the CheatBreaker `Performance` settings
+
+## 1.8.9 specific issues
+
+If Offline CheatBreaker 1.8.9 starts up with no sound, no crafting table icon and missing textures:
+
+- Close it
+- Launch normal Minecraft 1.8.9 (from the official Minecraft launcher)
+- Close it
+
+And you'll be able to play on Offline CheatBreaker 1.8.9 normally
+
+## Surround Sound on Windows
+
+If you have issues with surround sound not working try these steps:
+
+- Create a `alsoft.ini` file in `%appdata%`
+- Paste this into it:
+
+```
+[General]
+hrtf=false
+```
+
+Then restart Offline CheatBreaker and surround sound should work
