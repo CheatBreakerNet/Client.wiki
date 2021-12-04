@@ -91,6 +91,14 @@ If Offline CheatBreaker 1.8.9 starts up with no sound, no crafting table icon an
 
 And you'll be able to play on Offline CheatBreaker 1.8.9 normally
 
+## Cosmetics
+
+If cosmetics don't show up, make sure that:
+
+- You aren't playing on a cracked Minecraft server
+- You have capes enabled under `Skin Customization/Multiplayer Settings` and under `Video Settings` -> `Details`
+- You have Wings enabled in the CheatBreaker settings menu (right shift) - Only on 1.8.9
+
 ## Surround Sound on Windows
 
 If you have issues with surround sound not working try these steps:
