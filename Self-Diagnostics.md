@@ -54,6 +54,7 @@ If you're getting a `There was an error trying to launch the client` message, ma
 - Your firewall isn't blocking the Offline CheatBreaker launcher
 - You have a stable internet connection - Having an unstable connection may trigger that error message but keep downloading so simply ignore it
 - You launched Vanilla Minecraft 1.8.9 from the official Minecraft launcher at least once
+- Your system time and date are correct
 
 ## Crashes on launch
 
