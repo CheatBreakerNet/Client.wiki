@@ -1,3 +1,6 @@
+## Pre-Install
+Launching Vanilla Minecraft 1.8.9 from the official Minecraft launcher prior to installing Offline CheatBreaker is recommended
+
 ## Launcher & Client logs
 
 The launcher, 1.7.10 and 1.8.9 save their logs into the same log file which can be found here:
@@ -50,6 +53,7 @@ If you're getting a `There was an error trying to launch the client` message, ma
 - You have at least 300MB available on your main system drive
 - Your firewall isn't blocking the Offline CheatBreaker launcher
 - You have a stable internet connection - Having an unstable connection may trigger that error message but keep downloading so simply ignore it
+- You launched Vanilla Minecraft 1.8.9 from the official Minecraft launcher at least once
 
 ## Crashes on launch
 
