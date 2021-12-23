@@ -128,4 +128,4 @@ To be able to use your side mouse buttons on Offline CheatBreaker, you'll need t
 - [`X-Mouse Button Control`](https://www.highrez.co.uk/downloads/xmousebuttoncontrol.htm)
 
 ### Linux
-- [Key Mapper](https://github.com/sezanzeb/key-mapper)
+- [`Key Mapper`](https://github.com/sezanzeb/key-mapper)
