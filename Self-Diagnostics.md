@@ -120,6 +120,4 @@ Then restart Offline CheatBreaker and surround sound should work
 
 ## Side Mouse Buttons
 
-Side mouse buttons aren't supported at the moment.
-
-To be able to use them on Offline CheatBreaker, you'll need to remap them to keyboard keys using the software that came with your mouse or with another app like the Windows Mouse Manager, [`reWASD`](https://www.rewasd.com/how-to-make-a-mouse-macro) or [`X-Mouse Button Control`](https://www.highrez.co.uk/downloads/xmousebuttoncontrol.htm)
+To be able to use your side mouse buttons on Offline CheatBreaker, you'll need to remap them to keyboard keys using the software that came with your mouse or with another app like the Windows Mouse Manager, [`reWASD`](https://www.rewasd.com/how-to-make-a-mouse-macro) or [`X-Mouse Button Control`](https://www.highrez.co.uk/downloads/xmousebuttoncontrol.htm)
