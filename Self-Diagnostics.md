@@ -128,6 +128,7 @@ To be able to use your side mouse buttons on Offline CheatBreaker, you'll need t
 - [`X-Mouse Button Control`](https://www.highrez.co.uk/downloads/xmousebuttoncontrol.htm)
 
 ### macOS:
+- [`Mac Mouse Fix`](https://mousefix.org)
 - [`USB Overdrive`](https://www.usboverdrive.com)
 
 ### Linux
