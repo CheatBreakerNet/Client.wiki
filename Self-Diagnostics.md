@@ -48,7 +48,7 @@ If you're unable to login, make sure that:
 
 ## Launch error message
 
-If you're getting a `There was an error trying to launch the client` message, make sure that:
+If you're getting a `There was an error trying to launch the client` message or a `There was an error trying to run the game` message, make sure that:
 
 - You have at least 300MB available on your main system drive
 - Your firewall isn't blocking the Offline CheatBreaker launcher
