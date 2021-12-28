@@ -96,6 +96,8 @@ If Offline CheatBreaker 1.8.9 starts up with no sound, no crafting table icon an
 
 And you'll be able to play on Offline CheatBreaker 1.8.9 normally
 
+Please note that the `Connected Textures` setting doesn’t work at the moment
+
 ## Cosmetics
 
 If cosmetics don't show up, make sure that:
