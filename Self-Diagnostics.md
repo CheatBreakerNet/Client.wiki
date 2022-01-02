@@ -59,7 +59,7 @@ If you're getting a `There was an error trying to launch the client` message or 
 
 Crashes on start up can be caused by a couple of reasons:
 
-- Usage of GPUs older than Intel HD Graphics 4000 (2012) - [Temporary fix](https://github.com/Offline-CheatBreaker/Launcher/wiki/Temporary-fix-for-Intel-HD-Graphics-3000-(and-below))
+- Usage of GPUs older than Intel HD Graphics 4000 (2012) - [Fix](https://github.com/Offline-CheatBreaker/Launcher/wiki/Temporary-fix-for-Intel-HD-Graphics-3000-(and-below))
 - Usage of incompatible shaders - Any shaders that support Minecraft 1.9+ will crash Offline CheatBreaker 1.8.9 due to incompatible textures
 - Previous 32-bit Java installations on Windows could set your minimum RAM allocation amount to `512MB` while CB requires it to be set to `1024MB` - [Fix](https://github.com/Offline-CheatBreaker/Launcher/wiki/Java-minimum-RAM-allocation)
 - Any other reason - Feel free to create a new [Issue](https://github.com/Offline-CheatBreaker/Client/issues) if you're unable to resolve it by yourself
