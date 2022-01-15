@@ -42,6 +42,7 @@ If you're unable to login, make sure that:
 
 - Your account's age is set to at least 18 years old or that you have a parent account linked
 - Online multiplayer is enabled in your [Xbox privacy settings](https://account.xbox.com/en-us/Settings?activetab=main:privilegetab)
+- Your account's country is set to a country that's supported by Xbox Live
 - Your firewall isn't blocking the Offline CheatBreaker launcher
 
 **(Note: Xbox Game Pass accounts aren't supported at the moment)**
