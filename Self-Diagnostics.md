@@ -106,6 +106,7 @@ If cosmetics don't show up, make sure that:
 - You aren't playing on a cracked Minecraft server
 - You have capes enabled under `Skin Customization/Multiplayer Settings` and under `Video Settings` -> `Details`
 - You have Wings enabled in the CheatBreaker settings menu (right shift) - This setting is only available on 1.8.9
+- Your firewall isn't blocking CB
 
 ## Surround Sound on Windows
 
