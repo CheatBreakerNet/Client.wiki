@@ -89,6 +89,9 @@
 - [CB Lights](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/CB%20Lights.png)
 - [CB Red Sky](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/CB%20Red%20Sky.png)
 - [Wild CB](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/Wild%20CB.png)
+- [CB Abstract](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/CB%20Abstract.png)
+- [8Bit Ice Mountains](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/8Bit%20Ice%20Mountains.png)
+- [8Bit Night City](https://offlinecheatbreaker.com/Cosmetics/Normal/Capes/8Bit%20Night%20City.png)
 ### Wings:
 - [Black](https://offlinecheatbreaker.com/Cosmetics/Normal/Wings/Black.png)
 - [Blue](https://offlinecheatbreaker.com/Cosmetics/Normal/Wings/Blue.png)
