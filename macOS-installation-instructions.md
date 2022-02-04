@@ -13,7 +13,7 @@
 
 - Drag `Offline CheatBreaker` to the `Applications` folder
 
-- Right click `Offline CheatBreaker` in the `DMG` and press `Open`
+- Right click `Offline CheatBreaker` in the `DMG` and press `Open`, then press `Open` again in the popup
 
 - Close Offline CheatBreaker and eject the `DMG`
 
