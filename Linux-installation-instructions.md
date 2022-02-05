@@ -2,7 +2,7 @@
 
 - Click on the download button
 
-- Click on `Linux (Other)`
+- Click on `Linux`
 
 - Click on `DOWNLOAD`
 
