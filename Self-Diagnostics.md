@@ -1,6 +1,3 @@
-## Pre-Install
-Launching Vanilla Minecraft 1.8.9 from the official Minecraft launcher prior to installing Offline CheatBreaker is recommended
-
 ## Launcher & Client logs
 
 The launcher, 1.7.10 and 1.8.9 save their logs into the same log file which can be found here:
@@ -13,16 +10,11 @@ The launcher, 1.7.10 and 1.8.9 save their logs into the same log file which can 
 
 ## Installation issues
 
-Make sure that:
-
-- You have at least 300MB available on your main system drive
-- Make sure that the installer runs as admin/root - Unless you're using the Linux (Other) version
+Make sure that you have at least 300MB available on your main system drive
 
 In addition, feel free to visit our [OS Compatibility](https://github.com/Offline-Cheatbreaker/Client/wiki/OS-Compatibility) page for specific notes for your operating system
 
 ## Login issues
-
-**Before proceeding, make sure that you launched normal Minecraft (from the official Minecraft launcher) on your PC at least once**
 
 ### Mojang accounts
 
@@ -40,12 +32,8 @@ Simply wait a bit and then try again.
 
 If you're unable to login, make sure that:
 
-- Your account's age is set to at least 18 years old or that you have a parent account linked
 - Online multiplayer is enabled in your [Xbox privacy settings](https://account.xbox.com/en-us/Settings?activetab=main:privilegetab)
-- Your account's country is set to a country that's supported by Xbox Live
 - Your firewall isn't blocking the Offline CheatBreaker launcher
-
-**(Note: Xbox Game Pass accounts aren't supported at the moment)**
 
 ## Launch error message
 
@@ -53,16 +41,14 @@ If you're getting a `There was an error trying to launch the client` message or 
 
 - You have at least 300MB available on your main system drive
 - Your firewall isn't blocking the Offline CheatBreaker launcher
-- You have a stable internet connection - Having an unstable connection may trigger that error message but keep downloading so simply ignore it
-- Your system time and date are correct
+- You have a stable internet connection
+- Your system time and date are configured correctly
 
 ## Crashes on launch
 
 Crashes on start up can be caused by a couple of reasons:
 
-- Usage of GPUs older than Intel HD Graphics 4000 (2012) - [Fix](https://github.com/Offline-CheatBreaker/Launcher/wiki/Temporary-fix-for-Intel-HD-Graphics-3000-(and-below))
 - Usage of incompatible shaders - Any shaders that support Minecraft 1.9+ will crash Offline CheatBreaker 1.8.9 due to incompatible textures
-- Previous 32-bit Java installations on Windows could set your minimum RAM allocation amount to `512MB` while CB requires it to be set to `1024MB` - [Fix](https://github.com/Offline-CheatBreaker/Launcher/wiki/Java-minimum-RAM-allocation)
 - Any other reason - Feel free to create a new [Issue](https://github.com/Offline-CheatBreaker/Client/issues) if you're unable to resolve it by yourself
 
 ## Crashes while playing
@@ -88,14 +74,6 @@ Under `Video Settings` -> `Performance`
 Under the CheatBreaker `Performance` settings
 
 ## 1.8.9 specific issues
-
-If Offline CheatBreaker 1.8.9 starts up with no sound, no crafting table icon and missing textures:
-
-- Close it
-- Launch normal Minecraft 1.8.9 (from the official Minecraft launcher)
-- Close it
-
-And you'll be able to play on Offline CheatBreaker 1.8.9 normally
 
 Please note that the `Connected Textures` setting doesn’t work at the moment
 
