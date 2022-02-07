@@ -10,4 +10,4 @@
 
   This warning is completely normal as we aren't signing our installers (the cost of certificates isn't feasible for free projects)
   
-  Click on `More info` (Image: https://git.io/JITvG) and then on `Run anyway` (Image: https://git.io/JITvC) and you won't see this warning anymore
+  Click on [`More info`](https://git.io/JITvG) and then on [`Run anyway`](https://git.io/JITvC) and you won't see this warning anymore
