@@ -280,8 +280,6 @@
 - [Laughing](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Laughing.mp4)
 - [No](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/No.mp4)
 - [Pointing](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Pointing.mp4)
-- Popcorn
-- Pure Salt
 - [Shrug](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Shrug.mp4)
 - [T Pose](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/T%20Pose.mp4)
 - [Thinking](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Thinking.mp4)
@@ -316,8 +314,9 @@
 ### Capes:
 - [GoldenPvP Forest](https://offlinecheatbreaker.com/Cosmetics/Server/Capes/GoldenPvP%20Forest.png)
 - [GoldenPvP Sea](https://offlinecheatbreaker.com/Cosmetics/Server/Capes/GoldenPvP%20Sea.png)
-
-
+### Emotes:
+- Popcorn
+- Pure Salt
 
 ## Submit cosmetics
 
