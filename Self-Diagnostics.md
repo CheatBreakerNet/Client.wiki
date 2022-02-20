@@ -75,7 +75,8 @@ Under the CheatBreaker `Performance` settings
 
 ## 1.8.9 specific issues
 
-Please note that the `Connected Textures` setting doesn’t work at the moment
+- The `Connected Textures` setting doesn’t work at the moment
+- Server quick connect and `Connect with CheatBreaker` don’t work at the moment
 
 ## Cosmetics
 
