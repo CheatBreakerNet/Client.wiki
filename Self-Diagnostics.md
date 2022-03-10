@@ -20,6 +20,7 @@ In addition, feel free to visit our [OS Compatibility](https://github.com/Offlin
 
 If you're unable to login, make sure that:
 
+- Your account isn't required to migrate to a Microsoft Account
 - You're using your **Mojang Email and Password** when logging in
 - You didn't log in too many times in a short time period
 - Your firewall isn't blocking the Offline CheatBreaker launcher
