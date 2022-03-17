@@ -6,6 +6,8 @@ The launcher, 1.7.10 and 1.8.9 save their logs into the same log file which can 
 - macOS: `~/Library/Logs/Offline CheatBreaker/renderer.log`
 - Linux: `~/.config/Offline CheatBreaker/logs/renderer.log`
 
+Or by using the `SHOW LOGS` button on the `ABOUT` page in the launcher
+
 **(Note: Log saving requires the launcher to stay open or hidden)**
 
 ## Installation issues
@@ -15,21 +17,6 @@ Make sure that you have at least 300MB available on your main system drive
 In addition, feel free to visit our [OS Compatibility](https://github.com/Offline-Cheatbreaker/Client/wiki/OS-Compatibility) page for specific notes for your operating system
 
 ## Login issues
-
-### Mojang accounts
-
-If you're unable to login, make sure that:
-
-- Your account isn't required to migrate to a Microsoft Account
-- You're using your **Mojang Email and Password** when logging in
-- You didn't log in too many times in a short time period
-- Your firewall isn't blocking the Offline CheatBreaker launcher
-
-If you're unable to login, there's a chance that you're being rate limited by Mojang or that their authentication servers are offline.
-
-Simply wait a bit and then try again.
-
-### Microsoft accounts
 
 If you're unable to login, make sure that:
 
