@@ -2,9 +2,7 @@
 
 - Click on the download button
 
-- Click on `Linux`
-
-- Click on `DOWNLOAD`
+- Click on `DOWNLOAD` in the `Linux` section
 
 - <details>
   <summary>Full installation</summary>
@@ -21,5 +19,5 @@
 
   - **This method is not recommended but is still supported**
   
-  - Make sure that the the `AppImage` you downloaded is executable and then open it (by double clicking it).
+  - Make sure that the the `AppImage` you downloaded is executable and then open it (by double clicking it)
 </details>
