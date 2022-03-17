@@ -2,9 +2,7 @@
 
 - Click on the download button
 
-- Click on `macOS`
-
-- Click on `DOWNLOAD`
+- Click on `DOWNLOAD` in the `macOS` section
 
 - Open the `DMG`
 
