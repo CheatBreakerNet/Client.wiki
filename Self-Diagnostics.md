@@ -1,12 +1,6 @@
 ## Launcher & Client logs
 
-The launcher, 1.7.10 and 1.8.9 save their logs into the same log file which can be found here:
-
-- Windows: `%appdata%\Offline CheatBreaker\logs\renderer.log`
-- macOS: `~/Library/Logs/Offline CheatBreaker/renderer.log`
-- Linux: `~/.config/Offline CheatBreaker/logs/renderer.log`
-
-Or by using the `SHOW LOGS` button on the `ABOUT` page in the launcher
+The launcher, 1.7.10 and 1.8.9 save their logs into the same log file which can be accessed by using the `SHOW LOGS` button on the `ABOUT` page in the launcher
 
 **(Note: Log saving requires the launcher to stay open or hidden)**
 
