@@ -2,9 +2,7 @@
 
 - Click on the download button
 
-- Click on `Windows`
-
-- Click on `DOWNLOAD`
+- Click on `DOWNLOAD` in the `Windows` section
 
 - When you'll first open the Offline CheatBreaker launcher installer, you may get a warning from Windows Defender
 
