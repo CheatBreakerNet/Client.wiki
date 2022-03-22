@@ -229,7 +229,7 @@
 - [Ultra Network White](https://offlinecheatbreaker.com/Cosmetics/Server/Capes/Ultra%20White.png)
 ### Wings:
 - [Gold](https://offlinecheatbreaker.com/Cosmetics/Special/Wings/Gold.png)
-- [Ziblacking](https://offlinecheatbreaker.com/Cosmetics/Special/Wings/Ziblacking.png)
+- [Ziblacking](https://offlinecheatbreaker.com/Cosmetics/Media/Wings/Ziblacking.png)
 ### Emotes:
 - [Legacy Wave](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Legacy%20Wave.mp4)
 - [Hands up](https://offlinecheatbreaker.com/Cosmetics/Special/Emotes/Hands%20up.mp4)
