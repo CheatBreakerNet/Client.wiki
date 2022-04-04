@@ -22,7 +22,7 @@ If you're unable to login, make sure that:
 If you're getting a `There was an error trying to launch the client` message, make sure that:
 
 - You have at least 300MB available on your main system drive
-- (Windows only) Your network connection is configured as `Home/Private network` and not `Public network`
+- (Windows only) Your network connection is configured as a `Home/Private network` and not a `Public network`
 - Your firewall isn't blocking the Offline CheatBreaker launcher
 - You have a stable internet connection
 - Your system time and date are configured correctly
