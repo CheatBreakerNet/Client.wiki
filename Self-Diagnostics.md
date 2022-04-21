@@ -29,18 +29,14 @@ If you're getting a `There was an error trying to launch the client` message, ma
 
 ## Crashes on launch
 
-Crashes on start up can be caused by a couple of reasons:
-
-- Usage of incompatible shaders - Any shaders that support Minecraft 1.9+ will crash Offline CheatBreaker 1.8.9 due to incompatible textures
-- Any other reason - Feel free to create a new [Issue](https://github.com/Offline-CheatBreaker/Client/issues) if you're unable to resolve it by yourself
+Crashes on startup can be caused due to usage of incompatible shaders (Any shaders that support Minecraft 1.9+ will crash Offline CheatBreaker 1.8.9 due to incompatible textures)
 
 ## Crashes while playing
 
 Crashes while playing can be caused by a couple of reasons:
 
-- You need to allocate more RAM in the launcher's settings page
+- You need to allocate more RAM in the launcher's `SETTINGS` page
 - The server you're playing on has a faulty configuration
-- Any other reason - Feel free to create a new [Issue](https://github.com/Offline-CheatBreaker/Client/issues) if you're unable to resolve it by yourself
 
 ## Lagspikes
 
@@ -70,20 +66,6 @@ If cosmetics don't show up, make sure that:
 - You have Wings enabled in the CheatBreaker settings menu (right shift) - This setting is only available on 1.8.9
 - Your firewall isn't blocking CB
 
-## Surround Sound on Windows
-
-If you have issues with surround sound not working try these steps:
-
-- Create a `alsoft.ini` file in `%appdata%`
-- Paste this into it:
-
-```
-[General]
-hrtf=false
-```
-
-Then restart Offline CheatBreaker and surround sound should work
-
 ## Side Mouse Buttons
 
 To be able to use your side mouse buttons on Offline CheatBreaker, you'll need to remap them to keyboard keys using the software that came with your mouse or with another app:
@@ -99,3 +81,17 @@ To be able to use your side mouse buttons on Offline CheatBreaker, you'll need t
 
 ### Linux
 - [`Key Mapper`](https://github.com/sezanzeb/key-mapper)
+
+## Surround Sound on Windows
+
+If you have issues with surround sound not working try these steps:
+
+- Create a `alsoft.ini` file in `%appdata%`
+- Paste this into it:
+
+```
+[General]
+hrtf=false
+```
+
+Then restart Offline CheatBreaker and surround sound should work
