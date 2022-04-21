@@ -71,7 +71,7 @@ If cosmetics don't show up, make sure that:
 To be able to use your side mouse buttons on Offline CheatBreaker, you'll need to remap them to keyboard keys using the software that came with your mouse or with another app:
 
 ### Windows:
-- Windows Mouse Manager
+- `Windows Mouse Manager`
 - [`reWASD`](https://www.rewasd.com/how-to-make-a-mouse-macro)
 - [`X-Mouse Button Control`](https://www.highrez.co.uk/downloads/xmousebuttoncontrol.htm)
 
