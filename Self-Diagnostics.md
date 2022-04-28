@@ -82,6 +82,10 @@ To be able to use your side mouse buttons on Offline CheatBreaker, you'll need t
 ### Linux
 - [`Key Mapper`](https://github.com/sezanzeb/key-mapper)
 
+## Borderless Fullscreen
+Since Offline CheatBreaker doesn’t have custom fullscreen options at the moment, Windows players who want to be able to tab out of the game without disabling fullscreen will need to use a third party app, like  
+[`Borderless Gaming`](/Codeusa/Borderless-Gaming/releases)
+
 ## Surround Sound on Windows
 
 If you have issues with surround sound not working try these steps:
