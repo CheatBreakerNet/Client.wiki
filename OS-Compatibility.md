@@ -25,13 +25,14 @@ Feel free to create a new [issue](https://github.com/Offline-Cheatbreaker/Client
 
 # Linux
 
-|          Distro          | Compatible? |                                                                                                                                        Notes                                                                                                                                       |
-|:------------------------:|:-----------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
-|       Ubuntu 21.10       |     Yes     |                                                                                                                                                                                                                                                                                    |
-|       Ubuntu 21.04       |     Yes     |                                                                                                                                                                                                                                                                                    |
-|       Ubuntu 20.10       |     Yes     |                                                                                                                                                                                                                                                                                    |
-|       Ubuntu 20.04       |     Yes     |                                                                                                                                                                                                                                                                                    |
-|    Debian 10 (Buster)    |     Yes     |
-|    Debian 9 (Stretch)    |     Yes     |
-| EndeavourOS (2021.04.17) |     Yes     |                                                                                                                                                                                                                                                                                    |
-|        NixOS 21.11       |     Yes     | Some users might need to run this command to be able to install the launcher: `nix-shell -p pkgs.appimage-run`|
+| Distro                   | Compatible? | Notes                                                                                                          |
+|:------------------------:|:-----------:|:--------------------------------------------------------------------------------------------------------------:|
+| Ubuntu 22.04             | No          | There are some AppImage issues pending to be resolved on this distro                                           |
+| Ubuntu 21.10             | Yes         |                                                                                                                |
+| Ubuntu 21.04             | Yes         |                                                                                                                |
+| Ubuntu 20.10             | Yes         |                                                                                                                |
+| Ubuntu 20.04             | Yes         |                                                                                                                |
+| Debian 10 (Buster)       | Yes         |                                                                                                                |
+| Debian 9 (Stretch)       | Yes         |                                                                                                                |
+| EndeavourOS (2021.04.17) | Yes         |                                                                                                                |
+| NixOS 21.11              | Yes         | Some users might need to run this command to be able to install the launcher: `nix-shell -p pkgs.appimage-run` |
