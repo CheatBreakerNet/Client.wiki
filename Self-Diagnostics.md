@@ -72,7 +72,6 @@ To be able to use your side mouse buttons on Offline CheatBreaker, you'll need t
 
 ### Windows:
 - `Windows Mouse Manager`
-- [`reWASD`](https://www.rewasd.com/how-to-make-a-mouse-macro)
 - [`X-Mouse Button Control`](https://www.highrez.co.uk/downloads/xmousebuttoncontrol.htm)
 
 ### macOS:
