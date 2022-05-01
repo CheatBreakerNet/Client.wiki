@@ -3,18 +3,14 @@
 
 ### <ins>Official Links:</ins>
 
-[Website](https://offlinecheatbreaker.com)
+**Website:** https://offlinecheatbreaker.com
 
-[Twitter](https://twitter.com/OfflineCB)
+**Twitter:** https://twitter.com/OfflineCB
 
-[Discord](https://discord.offlinecheatbreaker.com)
+**Discord:** https://discord.offlinecheatbreaker.com
 
-[Telegram](https://t.me/OfflineCheatBreaker)
+**Telegram:** https://t.me/OfflineCheatBreaker
 
-[GitHub](https://github.com/Offline-CheatBreaker)
+### <ins>Additional Links:</ins>
 
-[Status](http://status.offlinecheatbreaker.com)
-
-### <ins>Credits list:</ins>
-
-https://offlinecheatbreaker.com/credits
+[**FAQ**](https://offlinecheatbreaker.com/faq) • [**Credits**](https://offlinecheatbreaker.com/credits) • [**Features**](https://github.com/Offline-Cheatbreaker/Client/wiki/Features) • [**Status**](https://status.offlinecheatbreaker.com) • [**GitHub**](https://github.com/Offline-CheatBreaker)
