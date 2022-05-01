@@ -17,4 +17,4 @@
 
 ### <ins>Credits list:</ins>
 
-https://credits.offlinecheatbreaker.com/
+https://offlinecheatbreaker.com/credits
