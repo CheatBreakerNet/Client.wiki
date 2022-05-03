@@ -325,4 +325,4 @@ In order to submit cosmetics, you'll need to join our [Discord server](https://d
 
 **Please note** that the cosmetics you post must be made by **you** and follow our templates: [Cape](https://offlinecheatbreaker.com/Cosmetics/Template/Cape.png) • [Wings](https://offlinecheatbreaker.com/Cosmetics/Template/Wings.png).
 
-If your submission was added to the client, you'll get the `cosmetics-designer` role.
+If your submission was added to the client, you'll get the `Cosmetics Designer` role.
