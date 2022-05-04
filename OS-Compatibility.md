@@ -27,7 +27,7 @@ Feel free to create a new [issue](https://github.com/Offline-Cheatbreaker/Client
 
 | Distro                   | Compatible? | Notes                                                                                                          |
 |:------------------------:|:-----------:|:--------------------------------------------------------------------------------------------------------------:|
-| Ubuntu 22.04             | No          | There are some AppImage issues pending to be resolved on this distro                                           |
+| Ubuntu 22.04             | Yes         | You need to start the launcher with the `--no-sandbox` argument                                           |
 | Ubuntu 21.10             | Yes         |                                                                                                                |
 | Ubuntu 21.04             | Yes         |                                                                                                                |
 | Ubuntu 20.10             | Yes         |                                                                                                                |
