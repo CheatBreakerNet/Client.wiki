@@ -13,4 +13,4 @@
 
 ### <ins>Additional Links:</ins>
 
-[**FAQ**](https://offlinecheatbreaker.com/faq) • [**Credits**](https://offlinecheatbreaker.com/credits) • [**Features**](https://github.com/Offline-Cheatbreaker/Client/wiki/Features) • [**Status**](https://status.offlinecheatbreaker.com) • [**GitHub**](https://github.com/Offline-CheatBreaker)
+[**FAQ**](https://offlinecheatbreaker.com/faq) • [**Credits**](https://offlinecheatbreaker.com/credits) • [**Features**](https://github.com/Offline-Cheatbreaker/Client/wiki/Features) • [**Status**](https://status.offlinecheatbreaker.com) • [**GitHub**](https://github.com/Offline-CheatBreaker)  • [**Security Advisory**](https://offlinecheatbreaker.com/security-advisory)
