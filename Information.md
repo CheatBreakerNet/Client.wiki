@@ -1,5 +1,5 @@
 # Offline CheatBreaker
-### The free FPS boosting modpack for Minecraft 1.7 & 1.8, now in an offline version.
+### The free FPS boosting modpack for Minecraft 1.7 & 1.8
 
 ### <ins>Official Links:</ins>
 
