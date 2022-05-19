@@ -10,6 +10,7 @@ Feel free to create a new [issue](https://github.com/Offline-Cheatbreaker/Client
 |    10   |     Yes     |
 |    8    |     Yes     |                                                                                                                                                                            |
 |    7    |     Yes     |                                Depending on your Service Pack, the launcher might not render correctly, resulting in a white screen                               |
+|    Vista    |     No     |                              |
 
 # macOS
 
