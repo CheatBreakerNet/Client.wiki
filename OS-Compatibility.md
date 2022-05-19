@@ -22,6 +22,7 @@ Feel free to create a new [issue](https://github.com/Offline-Cheatbreaker/Client
 | High Sierra (10.13.x) |     Yes     |       |
 |    Sierra (10.12.x)   |     Yes     |       |
 |  El Capitan (10.11.x) |     Yes     |       |
+|  Yosemite (10.10.x)   |     No      |       |
 
 # Linux
 
