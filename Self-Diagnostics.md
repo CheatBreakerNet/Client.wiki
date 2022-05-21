@@ -17,9 +17,9 @@ If you're unable to login, make sure that:
 - Online multiplayer is enabled in your [Xbox privacy settings](https://account.xbox.com/en-us/Settings?activetab=main:privilegetab)
 - Your firewall isn't blocking the Offline CheatBreaker launcher
 
-## Launch error message
+## Launching issues
 
-If you're getting a `There was an error trying to launch the client` message, make sure that:
+If you're getting a `There was an error trying to launch the client` message or clicking the launch button doesn't do anything, make sure that:
 
 - You have at least 300MB available on your main system drive
 - (Windows only) Your network connection is configured as a `Home/Private network` and not a `Public network`
