@@ -41,3 +41,4 @@
 | Memory Usage              | ✓      | ✓     |                                                                                                                                                                                    |
 | Saturation                | ✓      | ✓     |                                                                                                                                                                                    |
 | Hide nametags             | ✓      | ✕     | Located in the `Controls` settings as `Hide name plates`                                                                                                                                                                                    |
+| Pack Display             | ✓      | ✓     |                                                                                                                                                                                     |
