@@ -327,6 +327,8 @@
 - [YouTube Famous](https://offlinecheatbreaker.com/Cosmetics/Media/Capes/YouTube%20Famous.png)
 - [Twitch](https://offlinecheatbreaker.com/Cosmetics/Media/Capes/Twitch.png)
 - [Twitch Famous](https://offlinecheatbreaker.com/Cosmetics/Media/Capes/Twitch%20Famous.png)
+- [TikTok](https://offlinecheatbreaker.com/Cosmetics/Media/Capes/TikTok.png)
+- [TikTok Famous](https://offlinecheatbreaker.com/Cosmetics/Media/Capes/TikTok%20Famous.png)
 
 
 ## Server - (Cosmetics for our partnered servers. Achievable by joining giveaways)
