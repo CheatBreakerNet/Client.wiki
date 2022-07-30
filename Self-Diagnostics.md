@@ -52,6 +52,12 @@ Under `Video Settings` -> `Performance`
 
 Under the CheatBreaker `Performance` settings
 
+## 1.7.10 specific issue
+
+If you're using **Intel integrated graphics** and getting a glitched in game UI which also shows up on **Vanilla 1.7.10**, downgrade your graphics drivers to a version from early-mid 2021
+
+Version [27.20.100.9466](https://www.intel.com/content/www/us/en/download/19344/30381/intel-graphics-windows-dch-drivers.html) has been tested & verified to be working properly by multiple users (This driver version supports Intel 6th-11th gen CPUs)
+
 ## 1.8.9 specific issues
 
 - The `Connected Textures` setting doesn’t work at the moment
