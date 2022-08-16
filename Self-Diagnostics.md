@@ -27,6 +27,18 @@ If you're getting a `There was an error trying to launch the client` message or 
 - You have a stable internet connection
 - Your system time and date are configured correctly
 
+## Java minimum RAM allocation
+32-bit Java installations on Windows could set your minimum RAM allocation to `512MB` while CB requires it to be set to `1024MB`
+
+**Follow this guide to change your minimum Java RAM allocation:**
+
+1. From the Desktop, right-click `This PC` and click on `Properties`
+2. Click on the `Advanced System Settings` link in the left column
+3. In the `System Properties` window click on the `Environment Variables` button
+4. Find the `_JAVA_OPTIONS` variable
+5. Search for `512` in its field and replace it with `1024`
+6. Save and start CB
+
 ## Crashes on launch
 
 Crashes on startup can be caused due to usage of incompatible shaders (Any shaders that support Minecraft 1.9+ will crash Offline CheatBreaker 1.8.9 due to incompatible textures)
