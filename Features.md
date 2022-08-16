@@ -2,8 +2,8 @@
 - CB-like Launcher ([More details](https://github.com/Offline-Cheatbreaker/Launcher/releases))
 - 2018 and 2017 CB main menus (on 1.7.10)
 - Windows, macOS and Linux support
-- Free custom-made cosmetics ([More details](https://github.com/Offline-CheatBreaker/Client/wiki/Cosmetics))
-- Free Emotes & Other custom-made special cosmetics ([More details](https://github.com/Offline-Cheatbreaker/Client/wiki/Cosmetics#special---achievable-by-winning-giveaways-in-our-discord-server-or-by-nitro-boosting))
+- Free custom-made cosmetics ([More details](https://offlinecheatbreaker.com/cosmetics-normal))
+- Free Emotes & Other custom-made special cosmetics ([More details](https://offlinecheatbreaker.com/cosmetics-special))
 - Original 2018 CB assets (Panorama, icons, cosmetics, etc)
 - [Website](https://offlinecheatbreaker.com)
 - A working in-game friends list (with chat)
